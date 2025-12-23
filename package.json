@@ -62,5 +62,5 @@
         "predeploy": "npm run build",
         "deploy": "gh-pages -d dist"
     },
-    "homepage": "https://shonegrad.github.io/checkout-flow-design"
+    "homepage": "https://shonegrad.github.io/checkout-flow"
 }
